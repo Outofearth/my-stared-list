@@ -1,4 +1,9 @@
 AI/ML:
+- datawalkcloud/YunCai
+- Open-LLM-VTuber/Open-LLM-VTuber
+- facebookresearch/universal-brain
+- Arekejoker/qwen21-nsfw-pose-skill
+- PaddlePaddle/PaddleOCR
 - togg53192-cmd/jailbreaks
 - opensetlabs/openset-llm
 - garycaogan/gary-ai-live-avatar
@@ -112,6 +117,7 @@ AI/ML:
 - RVC-Project/Retrieval-based-Voice-Conversion-WebUI
 - AntonOsika/gpt-engineer
 3DM/P/AI:
+- Misakago/3Dto2D
 - ZimengXiong/PancakeSlicer
 - ferdous-alam/GenCAD
 - wquguru/cicada
@@ -285,6 +291,7 @@ TopGoodTool:
 - BCUninstaller/Bulk-Crap-Uninstaller
 - termux/termux-app
 Finance:
+- 51bodila/quant-trading-math
 - Weaxs/stock-analysis-plugin
 - myhhub/stock
 - paperswithbacktest/awesome-systematic-trading
@@ -540,6 +547,20 @@ MindMap/Doc:
 - Robbyant/lingbot-map
 - wanglin2/mind-map
 其他:
+- odoo/odoo
+- jishenghua/jshERP
+- lframework/xingyun
+- andrewyng/openworker
+- jub0t/Concat
+- Eynnzerr/TelemetryCleaner
+- Yigder/Prism
+- garinasset/leak-check
+- PurpleDoubleD/locally-uncensored
+- HKUDS/Game-Anything
+- erkamyaman/sleepytoken
+- sai2fast/zword
+- langbot-app/LangBot
+- Misakago/langcore-live2d-studio
 - wrong-nebula/sculta
 - reubenstr/ElectroPup
 - anmolkapil/plexo
@@ -622,6 +643,7 @@ MindMap/Doc:
 - goodseafly/how-to-make-work-pay
 - zerx-lab/FluxDown
 - happycola233/tchMaterial-parser
+- qingjian-team/qingjian
 - KingKongRobotics/jumper
 - NVlabs/Eagle
 - ERRRC/xingcezhenti
