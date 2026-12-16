@@ -1,4 +1,7 @@
 AI/ML:
+- imdodd/AIStock4A
+- k2-fsa/OmniVoice
+- 88lin/computer-repair-skill
 - datawalkcloud/YunCai
 - Open-LLM-VTuber/Open-LLM-VTuber
 - facebookresearch/universal-brain
@@ -30,6 +33,7 @@ AI/ML:
 - KKKKhazix/AIHOT
 - cclank/lanshu-create-ai-presenter-video
 - Vincentwei1021/anything2explainer
+- autonomous-ai/physical-ai
 - shuyu-labs/BigBanana-AI-Director
 - garychowcmu/daizhigev20
 - Anil-matcha/Open-Generative-AI
@@ -351,6 +355,7 @@ NetworkTools:
 - Onezyh/Worker-Vless-2-SUB
 - freefq/free
 Books/Learning:
+- derekfuture/livebook
 - 132465798a/zx-study
 - virgiliojr94/book-to-skill
 - WANGXIN-567/weread-book-exporter
@@ -429,6 +434,7 @@ ESP32/Hardware:
 - ycheng517/ar4_ros_driver
 - Duet3D/RepRapFirmware
 Skill Box:
+- mxyhi/ok-skills
 - PenglongHuang/chinese-novelist-skill
 - vbskycn/iptv
 - product-on-purpose/pm-skills
@@ -482,7 +488,7 @@ Awesome:
 - jivoi/awesome-osint
 Dev:
 - JuneYaooo/rea-video
-- kaomei/stickman-video-director
+- doorlessai/stickman-video-director
 - andyhuo520/digital-human-koubo
 - Faceplugin-ltd/Open-Source-Face-Recognition-SDK
 - YILS-LIN/short-video-factory
@@ -547,6 +553,7 @@ MindMap/Doc:
 - Robbyant/lingbot-map
 - wanglin2/mind-map
 其他:
+- razvandimescu/numa
 - odoo/odoo
 - jishenghua/jshERP
 - lframework/xingyun
@@ -662,7 +669,6 @@ MindMap/Doc:
 - searxng/searxng
 - NORMAL-EX/LetRecovery
 - microsoft/markitdown
-- autonomous-ai/lampOS
 - shiyi-0x7f/zlib-mcp
 - roboflow/rf-detr
 - bin456789/reinstall
