@@ -1,4 +1,5 @@
 AI/ML:
+- janestreet/agent_skills
 - imdodd/AIStock4A
 - k2-fsa/OmniVoice
 - 88lin/computer-repair-skill
@@ -182,7 +183,7 @@ Robot:
 - freemocap/freemocap
 - Seeed-Projects/reBot-DevArm
 - dorianborian/sesame-robot
-- menloresearch/asimov-v0
+- asimovinc/asimov-v0
 - enactic/openarm
 - HybridRobotics/berkeley-humanoid-lite
 - chvmp/champ
@@ -403,6 +404,7 @@ ClawFamily:
 - 666ghj/BettaFish
 - awesomedata/awesome-public-datasets
 ESP32/Hardware:
+- timbeh/esp32c3-openhaystack
 - xmwengxing/CFPilot
 - Kianuni/Erosion-CN
 - yarrick/pingfs
@@ -532,6 +534,7 @@ Cloud:
 - zhuima/awesome-cloudflare
 - istoreos/istoreos-cloud
 OS:
+- dchristl/macless-haystack
 - arnold117/iOS-NOIR
 - andyhuo520/MacCheck
 - rddmwmddr/android-ad-cleaner
@@ -542,9 +545,9 @@ SmartHome:
 - kritishmohapatra/100_Days_100_IoT_Projects
 - home-assistant/home-assistant.io
 Download:
+- caolvchong-top/twitter_download
 - zengshuangzi/mcd-money-saver
 - kkk-bot/HowToGetAlong
-- EthanYoQ/Invoice-Downloader
 - tonhowtf/omniget
 - aandrew-me/ytDownloader
 MindMap/Doc:
@@ -553,6 +556,17 @@ MindMap/Doc:
 - Robbyant/lingbot-map
 - wanglin2/mind-map
 其他:
+- st-tech/ppf-contact-solver
+- Root0ne/gguf-radar
+- lymvista/DeskDive
+- wy51ai/weduboard
+- syncthing/syncthing
+- nexu-io/opentv
+- titanwings/distilly
+- blader/humanizer
+- OpenMontageInc/OpenMontage
+- JuliusBrussee/caveman
+- obra/superpowers
 - razvandimescu/numa
 - odoo/odoo
 - jishenghua/jshERP
