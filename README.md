@@ -349,12 +349,21 @@
 - [lingbot-map](https://github.com/Robbyant/lingbot-map) - [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction
 - [mind-map](https://github.com/wanglin2/mind-map) - SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.
 
-## 未分组 (443)
+## 未分组 (452)
+- [DeFormer](https://github.com/facebookresearch/DeFormer) - Music Source Separation
+- [ontology-anything](https://github.com/gogoymh/ontology-anything) - Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+- [Aiva](https://github.com/7XLabs/Aiva) - Open-source AI voice agent & AI receptionist — answers calls 24/7, books appointments, takes orders, speaks 8+ languages. Claude + Twilio + Next.js.
+- [Tel-Agent](https://github.com/Dpro-at/Tel-Agent) - AI phone assistant | open-source
+- [AgentLine](https://github.com/AgentLineHQ/AgentLine) - Open-source AI phone API for voice agents. Give Claude, Cursor, OpenClaw, or any LLM a real phone number — outbound/inbound calls, SMS, transcripts, MCP, DTMF/IVR. FastAPI + SignalWire + Deepgram. Sel...
+- [agentring](https://github.com/mutonby/agentring) - Let your AI agents call your phone over VoIP, and call them back. Your phone rings like a real call, even locked; a voice AI talks it through and returns the transcript. Self-hosted, open source, no p...
+- [H3-tela-Studio](https://github.com/FX-FeiHou/H3-tela-Studio) - 小肥猴 H3-tela Studio：tela（MiniMax-H3）本地工作台，Windows 桌面版，带在线更新。免费，非商业。
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
+- [agents](https://github.com/livekit/agents) - A framework for building realtime voice AI agents 🤖🎙️📹
 - [mannequin-master](https://github.com/DASungta/mannequin-master) - 白模制作：把电影/视频片段做成红白模绿幕动作母版（agent skill + 脚本）
 - [FinGenius](https://github.com/HuaYaoAI/FinGenius) - 
 - [humanoit](https://github.com/azakhary/humanoit) - Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 - [GNM](https://github.com/google/GNM) - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-- [exercise-database](https://github.com/movekit-dev/exercise-database) - Open exercise database in JSON & CSV with muscles, equipment, gym aliases, and 3D MP4 previews. Zero-key ExerciseDB alternative backed by MoveKit's commercial H.264 workout animations and API.
+- [exercise-database](https://github.com/movekit-dev/exercise-database) - Open exercise database for fitness apps: a JSON & CSV dataset of workout exercises with muscles, equipment, gym aliases, and 3D MP4 previews. Zero-key ExerciseDB alternative backed by MoveKit's commer...
 - [wechat-bot](https://github.com/wangrongding/wechat-bot) - 🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. Connects ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi for auto-replies, community analysis, contact management, and inactive-...
 - [chanlun-02](https://github.com/liverpooler001/chanlun-02) - 缠论（《教你炒股票》108 课）的可自检实现：笔 / 线段 / 中枢 / 扩展 / 9 段升级 / 三类买卖点，附概念卡、全景图与 TradingView 指标
 - [xiaoyu](https://github.com/hsuehly/xiaoyu) - 基于 Flutter 的开源数字人陪伴 App，支持 iOS 与 Android，接入 Vidu 和 Agora，实现实时语音、视频互动与快捷动作。
@@ -475,7 +484,7 @@
 - [tapilot](https://github.com/tapilot-ai/tapilot) - Control your Android phone with natural language. No computer required. Powered by Midscene, with Skills and a Codex plugin.
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) - An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CL...
 - [OpenScan3](https://github.com/OpenScan-org/OpenScan3) - Firmware for controlling OpenScan devices.
-- [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) - Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support ...
+- [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) - Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Q...
 - [survival-llm](https://github.com/anonnerdfrenzy/survival-llm) - A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer.
 - [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) - Ming-3.0-tts is an open-source TTS model family with 0.5B dense and 7.9B-A1.3B MoE variants, supporting multilingual speech, voice cloning, voice design, and natural-language control.
 - [wrong-notebook](https://github.com/margrop/wrong-notebook) - 小马错题本 (PonyNote)：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted wrong-question notebook
@@ -741,7 +750,7 @@
 - [XHTTP-Installer](https://github.com/avacocloud/XHTTP-Installer) - VLESS+XHTTP+TLS Auto-Installer for Ubuntu — Vercel / Netlify relay
 - [image-blaster](https://github.com/neilsonnn/image-blaster) - An image-to-world skillset for Claude.
 - [qBittorrent-Enhanced-Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition) - [Unofficial] qBittorrent Enhanced, based on qBittorrent
-- [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a...
+- [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a...
 - [MeiGen-AI-Design-MCP](https://github.com/jau123/MeiGen-AI-Design-MCP) - Discover inspiration and create images and videos with the latest AI models. Works with ChatGPT, Claude, Cursor, and other MCP clients.
 - [openhuman](https://github.com/tinyhumansai/openhuman) - The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
 - [follow-builders](https://github.com/zarazhangrui/follow-builders) - AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.
