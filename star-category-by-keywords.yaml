@@ -1,4 +1,9 @@
 AI/ML:
+- 7XLabs/Aiva
+- Dpro-at/Tel-Agent
+- AgentLineHQ/AgentLine
+- mutonby/agentring
+- livekit/agents
 - janestreet/agent_skills
 - imdodd/AIStock4A
 - k2-fsa/OmniVoice
@@ -122,6 +127,7 @@ AI/ML:
 - RVC-Project/Retrieval-based-Voice-Conversion-WebUI
 - AntonOsika/gpt-engineer
 3DM/P/AI:
+- facebookresearch/DeFormer
 - Misakago/3Dto2D
 - ZimengXiong/PancakeSlicer
 - ferdous-alam/GenCAD
@@ -296,6 +302,7 @@ TopGoodTool:
 - BCUninstaller/Bulk-Crap-Uninstaller
 - termux/termux-app
 Finance:
+- liverpooler001/chanlun-02
 - 51bodila/quant-trading-math
 - Weaxs/stock-analysis-plugin
 - myhhub/stock
@@ -556,6 +563,17 @@ MindMap/Doc:
 - Robbyant/lingbot-map
 - wanglin2/mind-map
 其他:
+- gogoymh/ontology-anything
+- FX-FeiHou/H3-tela-Studio
+- OpenBMB/VoxCPM
+- DASungta/mannequin-master
+- HuaYaoAI/FinGenius
+- azakhary/humanoit
+- google/GNM
+- movekit-dev/exercise-database
+- wangrongding/wechat-bot
+- hsuehly/xiaoyu
+- Zagitta/gpu-unlock
 - st-tech/ppf-contact-solver
 - Root0ne/gguf-radar
 - lymvista/DeskDive
@@ -723,7 +741,7 @@ MindMap/Doc:
 - odysseus-dev/odysseus
 - OpenCut-app/OpenCut
 - duixcom/Duix-Avatar
-- Lynpoint/CyberVerse
+- dsd2077/CyberVerse
 - frappe/erpnext
 - santinic/audiblez
 - Michael-A-Kuykendall/shimmy
