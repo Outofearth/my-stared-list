@@ -1,4 +1,7 @@
 AI/ML:
+- mromidev/claude-animated-shorts
+- doorlessai/explainer-video
+- 2noise/ChatTTS
 - 7XLabs/Aiva
 - Dpro-at/Tel-Agent
 - AgentLineHQ/AgentLine
@@ -127,6 +130,7 @@ AI/ML:
 - RVC-Project/Retrieval-based-Voice-Conversion-WebUI
 - AntonOsika/gpt-engineer
 3DM/P/AI:
+- facebookresearch/sam-3d-body
 - facebookresearch/DeFormer
 - Misakago/3Dto2D
 - ZimengXiong/PancakeSlicer
@@ -180,6 +184,7 @@ AI/ML:
 - gnea/grbl
 - Pacmanfan/MultiScan
 Robot:
+- emberian/swarmholler
 - OpenHands/OpenHands
 - PetoiCamp/OpenCatEsp32-Quadruped-Robot
 - pollen-robotics/microduck
@@ -363,6 +368,7 @@ NetworkTools:
 - Onezyh/Worker-Vless-2-SUB
 - freefq/free
 Books/Learning:
+- alchaincyf/huashu-art-motion
 - derekfuture/livebook
 - 132465798a/zx-study
 - virgiliojr94/book-to-skill
@@ -411,6 +417,7 @@ ClawFamily:
 - 666ghj/BettaFish
 - awesomedata/awesome-public-datasets
 ESP32/Hardware:
+- momoq/open-hardware-bom
 - timbeh/esp32c3-openhaystack
 - xmwengxing/CFPilot
 - Kianuni/Erosion-CN
@@ -496,6 +503,7 @@ Awesome:
 - sindresorhus/awesome
 - jivoi/awesome-osint
 Dev:
+- Vincentwei1021/video-shotcraft
 - JuneYaooo/rea-video
 - doorlessai/stickman-video-director
 - andyhuo520/digital-human-koubo
@@ -563,6 +571,15 @@ MindMap/Doc:
 - Robbyant/lingbot-map
 - wanglin2/mind-map
 其他:
+- elvarofficial/teardown
+- lemomo-ai/lemo-opuscar
+- Leonxlnx/earshot
+- ManimCommunity/manim
+- afterlight-engineering/open-maker
+- samynhn/LiteCa
+- Tencent-Hunyuan/HY-World-2.0
+- SenseiIssei/Caruspex
+- Cai-aa/EngiAxis-Connector
 - gogoymh/ontology-anything
 - FX-FeiHou/H3-tela-Studio
 - OpenBMB/VoxCPM
