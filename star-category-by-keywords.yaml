@@ -1,4 +1,5 @@
 AI/ML:
+- openai/openai-live-esp32
 - mromidev/claude-animated-shorts
 - doorlessai/explainer-video
 - 2noise/ChatTTS
@@ -130,6 +131,7 @@ AI/ML:
 - RVC-Project/Retrieval-based-Voice-Conversion-WebUI
 - AntonOsika/gpt-engineer
 3DM/P/AI:
+- thinksmart-systems/cadio
 - facebookresearch/sam-3d-body
 - facebookresearch/DeFormer
 - Misakago/3Dto2D
@@ -264,6 +266,7 @@ TopGoodTool:
 - jlcodes99/cockpit-tools
 - averygan/reclip
 - HBAI-Ltd/Toonflow-app
+- OpenCut-app/editor
 - HKUDS/CLI-Anything
 - avacocloud/XHTTP-Installer
 - bytedance/UI-TARS-desktop
@@ -341,7 +344,6 @@ Finance:
 - fmzquant/strategies
 - lh4d/quantfinance
 NetworkTools:
-- ZiChuanLan/freebie-radar
 - hagezi/dns-blocklists
 - Ebony-Vinyl/dsh-our-free-model
 - zizifn/edgetunnel
@@ -504,6 +506,7 @@ Awesome:
 - jivoi/awesome-osint
 Dev:
 - Vincentwei1021/video-shotcraft
+- ZiChuanLan/Resource-radar
 - JuneYaooo/rea-video
 - doorlessai/stickman-video-director
 - andyhuo520/digital-human-koubo
@@ -571,6 +574,9 @@ MindMap/Doc:
 - Robbyant/lingbot-map
 - wanglin2/mind-map
 其他:
+- Leonxlnx/cinetic
+- mvanhorn/panda-panda-panda
+- weenas/castbay
 - elvarofficial/teardown
 - lemomo-ai/lemo-opuscar
 - Leonxlnx/earshot
@@ -756,7 +762,6 @@ MindMap/Doc:
 - chenglou/pretext
 - nexu-io/open-design
 - odysseus-dev/odysseus
-- OpenCut-app/OpenCut
 - duixcom/Duix-Avatar
 - dsd2077/CyberVerse
 - frappe/erpnext
